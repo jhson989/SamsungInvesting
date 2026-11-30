@@ -1,76 +1,76 @@
 {
  "mode": "flows",
- "finished_at_kst": "2026-11-28T04:09:40+09:00",
+ "finished_at_kst": "2026-12-01T07:52:02+09:00",
  "results": [
   {
    "source": "daum_daily_samsung",
    "ok": true,
-   "rows": 605,
+   "rows": 607,
    "error": "",
-   "at_kst": "2026-11-28T04:09:24+09:00"
+   "at_kst": "2026-12-01T07:51:48+09:00"
   },
   {
    "source": "daum_daily_skhynix",
    "ok": true,
-   "rows": 605,
+   "rows": 607,
    "error": "",
-   "at_kst": "2026-11-28T04:09:26+09:00"
+   "at_kst": "2026-12-01T07:51:49+09:00"
   },
   {
    "source": "daum_daily_kospi",
    "ok": true,
-   "rows": 605,
+   "rows": 606,
    "error": "",
-   "at_kst": "2026-11-28T04:09:26+09:00"
+   "at_kst": "2026-12-01T07:51:50+09:00"
   },
   {
    "source": "daum_daily_kosdaq",
    "ok": true,
-   "rows": 605,
+   "rows": 606,
    "error": "",
-   "at_kst": "2026-11-28T04:09:27+09:00"
+   "at_kst": "2026-12-01T07:51:51+09:00"
   },
   {
    "source": "naver_daily_samsung",
    "ok": true,
-   "rows": 536,
+   "rows": 537,
    "error": "",
-   "at_kst": "2026-11-28T04:09:28+09:00"
+   "at_kst": "2026-12-01T07:51:51+09:00"
   },
   {
    "source": "naver_daily_kospi",
    "ok": true,
-   "rows": 536,
+   "rows": 537,
    "error": "",
-   "at_kst": "2026-11-28T04:09:29+09:00"
+   "at_kst": "2026-12-01T07:51:52+09:00"
   },
   {
    "source": "yahoo_daily_kr",
    "ok": true,
-   "rows": 2413,
+   "rows": 2415,
    "error": "",
-   "at_kst": "2026-11-28T04:09:30+09:00"
+   "at_kst": "2026-12-01T07:51:53+09:00"
   },
   {
    "source": "daum_investor_samsung",
    "ok": true,
-   "rows": 606,
+   "rows": 607,
    "error": "",
-   "at_kst": "2026-11-28T04:09:30+09:00"
+   "at_kst": "2026-12-01T07:51:54+09:00"
   },
   {
    "source": "naver_trend_samsung",
    "ok": true,
-   "rows": 66,
+   "rows": 67,
    "error": "",
-   "at_kst": "2026-11-28T04:09:32+09:00"
+   "at_kst": "2026-12-01T07:51:54+09:00"
   },
   {
    "source": "krx_flows_samsung",
    "ok": false,
    "rows": 0,
    "error": "ValueError: empty response",
-   "at_kst": "2026-11-28T04:09:32+09:00"
+   "at_kst": "2026-12-01T07:51:55+09:00"
   }
  ]
 }
