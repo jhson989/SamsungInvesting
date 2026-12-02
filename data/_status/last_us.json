@@ -1,20 +1,20 @@
 {
  "mode": "us",
- "finished_at_kst": "2026-12-01T19:39:03+09:00",
+ "finished_at_kst": "2026-12-03T02:21:56+09:00",
  "results": [
   {
    "source": "daum_daily_sox",
    "ok": true,
-   "rows": 806,
+   "rows": 808,
    "error": "",
-   "at_kst": "2026-12-01T19:39:00+09:00"
+   "at_kst": "2026-12-03T02:21:53+09:00"
   },
   {
    "source": "yahoo_daily_us",
    "ok": true,
-   "rows": 5342,
+   "rows": 5355,
    "error": "",
-   "at_kst": "2026-12-01T19:39:01+09:00"
+   "at_kst": "2026-12-03T02:21:54+09:00"
   }
  ]
 }
