@@ -281,3 +281,5 @@ daum_quote_skhynix,True,1,,2026-12-04T09:55:33+09:00,intraday,2026-12-04T09:55:3
 daum_quote_kospi,True,1,,2026-12-04T09:55:34+09:00,intraday,2026-12-04T09:55:37+09:00
 daum_quote_kosdaq,True,1,,2026-12-04T09:55:35+09:00,intraday,2026-12-04T09:55:37+09:00
 naver_realtime_samsung,True,1,,2026-12-04T09:55:36+09:00,intraday,2026-12-04T09:55:37+09:00
+daum_daily_sox,True,809,,2026-12-04T19:59:29+09:00,us,2026-12-04T19:59:32+09:00
+yahoo_daily_us,True,5363,,2026-12-04T19:59:30+09:00,us,2026-12-04T19:59:32+09:00
