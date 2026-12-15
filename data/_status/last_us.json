@@ -1,20 +1,20 @@
 {
  "mode": "us",
- "finished_at_kst": "2026-12-12T20:48:26+09:00",
+ "finished_at_kst": "2026-12-16T00:59:31+09:00",
  "results": [
   {
    "source": "daum_daily_sox",
-   "ok": true,
-   "rows": 815,
-   "error": "",
-   "at_kst": "2026-12-12T20:48:23+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/quote/US.SOX/days?page=1&perPage=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x77c10625ee90>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T00:59:10+09:00"
   },
   {
    "source": "yahoo_daily_us",
    "ok": true,
-   "rows": 5405,
+   "rows": 5419,
    "error": "",
-   "at_kst": "2026-12-12T20:48:25+09:00"
+   "at_kst": "2026-12-16T00:59:30+09:00"
   }
  ]
 }
