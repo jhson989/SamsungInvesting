@@ -1,111 +1,111 @@
 {
  "mode": "close",
- "finished_at_kst": "2026-12-15T12:21:53+09:00",
+ "finished_at_kst": "2026-12-16T11:54:59+09:00",
  "results": [
   {
    "source": "daum_quote_samsung",
-   "ok": true,
-   "rows": 1,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:32+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/quotes/A005930?summary=false&changeStatistics=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x773158db0610>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:51:40+09:00"
   },
   {
    "source": "daum_quote_skhynix",
-   "ok": true,
-   "rows": 1,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:34+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/quotes/A000660?summary=false&changeStatistics=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x773158821610>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:52:01+09:00"
   },
   {
    "source": "daum_quote_kospi",
-   "ok": true,
-   "rows": 1,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:35+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/quotes/KGG01P?summary=false&changeStatistics=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x773158823490>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:52:21+09:00"
   },
   {
    "source": "daum_quote_kosdaq",
-   "ok": true,
-   "rows": 1,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:36+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/quotes/QGG01P?summary=false&changeStatistics=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7731588512d0>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:52:42+09:00"
   },
   {
    "source": "naver_realtime_samsung",
    "ok": true,
    "rows": 1,
    "error": "",
-   "at_kst": "2026-12-15T12:21:37+09:00"
+   "at_kst": "2026-12-16T11:53:02+09:00"
   },
   {
    "source": "daum_daily_samsung",
-   "ok": true,
-   "rows": 617,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:38+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/charts/A005930/days?limit=10&adjusted=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x773158822650>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:53:03+09:00"
   },
   {
    "source": "daum_daily_skhynix",
-   "ok": true,
-   "rows": 617,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:39+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/charts/A000660/days?limit=10&adjusted=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x773158823190>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:53:24+09:00"
   },
   {
    "source": "daum_daily_kospi",
-   "ok": true,
-   "rows": 617,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:40+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/charts/KGG01P/days?limit=10&adjusted=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x773158851f10>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:53:44+09:00"
   },
   {
    "source": "daum_daily_kosdaq",
-   "ok": true,
-   "rows": 617,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:41+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/charts/QGG01P/days?limit=10&adjusted=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7731587da890>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:54:05+09:00"
   },
   {
    "source": "naver_daily_samsung",
    "ok": true,
-   "rows": 548,
+   "rows": 549,
    "error": "",
-   "at_kst": "2026-12-15T12:21:41+09:00"
+   "at_kst": "2026-12-16T11:54:25+09:00"
   },
   {
    "source": "naver_daily_kospi",
    "ok": true,
-   "rows": 548,
+   "rows": 549,
    "error": "",
-   "at_kst": "2026-12-15T12:21:42+09:00"
+   "at_kst": "2026-12-16T11:54:26+09:00"
   },
   {
    "source": "yahoo_daily_kr",
    "ok": true,
-   "rows": 2449,
+   "rows": 2452,
    "error": "",
-   "at_kst": "2026-12-15T12:21:43+09:00"
+   "at_kst": "2026-12-16T11:54:27+09:00"
   },
   {
    "source": "daum_investor_samsung",
-   "ok": true,
-   "rows": 617,
-   "error": "",
-   "at_kst": "2026-12-15T12:21:44+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/investor/days?symbolCode=A005930&page=1&perPage=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x773156eac450>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-16T11:54:28+09:00"
   },
   {
    "source": "naver_trend_samsung",
    "ok": true,
-   "rows": 77,
+   "rows": 78,
    "error": "",
-   "at_kst": "2026-12-15T12:21:45+09:00"
+   "at_kst": "2026-12-16T11:54:48+09:00"
   },
   {
    "source": "krx_flows_samsung",
    "ok": false,
    "rows": 0,
    "error": "ValueError: empty response",
-   "at_kst": "2026-12-15T12:21:46+09:00"
+   "at_kst": "2026-12-16T11:54:49+09:00"
   }
  ]
 }
