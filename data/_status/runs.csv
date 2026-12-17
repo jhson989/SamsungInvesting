@@ -531,3 +531,18 @@ daum_quote_skhynix,False,0,"ConnectTimeout: HTTPSConnectionPool(host='finance.da
 daum_quote_kospi,False,0,"ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/quotes/KGG01P?summary=false&changeStatistics=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x703eb12c3bd0>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",2026-12-17T14:39:23+09:00,intraday,2026-12-17T14:40:04+09:00
 daum_quote_kosdaq,False,0,"ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/quotes/QGG01P?summary=false&changeStatistics=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x703eb12d5a50>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",2026-12-17T14:39:43+09:00,intraday,2026-12-17T14:40:04+09:00
 naver_realtime_samsung,True,2,,2026-12-17T14:40:04+09:00,intraday,2026-12-17T14:40:04+09:00
+daum_quote_samsung,True,2,,2026-12-17T23:03:19+09:00,close,2026-12-17T23:03:39+09:00
+daum_quote_skhynix,True,2,,2026-12-17T23:03:20+09:00,close,2026-12-17T23:03:39+09:00
+daum_quote_kospi,True,2,,2026-12-17T23:03:21+09:00,close,2026-12-17T23:03:39+09:00
+daum_quote_kosdaq,True,2,,2026-12-17T23:03:22+09:00,close,2026-12-17T23:03:39+09:00
+naver_realtime_samsung,True,3,,2026-12-17T23:03:23+09:00,close,2026-12-17T23:03:39+09:00
+daum_daily_samsung,True,619,,2026-12-17T23:03:24+09:00,close,2026-12-17T23:03:39+09:00
+daum_daily_skhynix,True,619,,2026-12-17T23:03:25+09:00,close,2026-12-17T23:03:39+09:00
+daum_daily_kospi,True,619,,2026-12-17T23:03:25+09:00,close,2026-12-17T23:03:39+09:00
+daum_daily_kosdaq,True,619,,2026-12-17T23:03:26+09:00,close,2026-12-17T23:03:39+09:00
+naver_daily_samsung,True,550,,2026-12-17T23:03:27+09:00,close,2026-12-17T23:03:39+09:00
+naver_daily_kospi,True,550,,2026-12-17T23:03:28+09:00,close,2026-12-17T23:03:39+09:00
+yahoo_daily_kr,True,2455,,2026-12-17T23:03:28+09:00,close,2026-12-17T23:03:39+09:00
+daum_investor_samsung,True,620,,2026-12-17T23:03:30+09:00,close,2026-12-17T23:03:39+09:00
+naver_trend_samsung,True,80,,2026-12-17T23:03:31+09:00,close,2026-12-17T23:03:39+09:00
+krx_flows_samsung,False,0,ValueError: empty response,2026-12-17T23:03:32+09:00,close,2026-12-17T23:03:39+09:00
