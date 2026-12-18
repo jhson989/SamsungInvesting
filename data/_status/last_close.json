@@ -1,111 +1,111 @@
 {
  "mode": "close",
- "finished_at_kst": "2026-12-17T23:03:39+09:00",
+ "finished_at_kst": "2026-12-18T22:42:58+09:00",
  "results": [
   {
    "source": "daum_quote_samsung",
    "ok": true,
    "rows": 2,
    "error": "",
-   "at_kst": "2026-12-17T23:03:19+09:00"
+   "at_kst": "2026-12-18T22:42:36+09:00"
   },
   {
    "source": "daum_quote_skhynix",
    "ok": true,
    "rows": 2,
    "error": "",
-   "at_kst": "2026-12-17T23:03:20+09:00"
+   "at_kst": "2026-12-18T22:42:37+09:00"
   },
   {
    "source": "daum_quote_kospi",
    "ok": true,
    "rows": 2,
    "error": "",
-   "at_kst": "2026-12-17T23:03:21+09:00"
+   "at_kst": "2026-12-18T22:42:38+09:00"
   },
   {
    "source": "daum_quote_kosdaq",
    "ok": true,
    "rows": 2,
    "error": "",
-   "at_kst": "2026-12-17T23:03:22+09:00"
+   "at_kst": "2026-12-18T22:42:39+09:00"
   },
   {
    "source": "naver_realtime_samsung",
    "ok": true,
-   "rows": 3,
+   "rows": 2,
    "error": "",
-   "at_kst": "2026-12-17T23:03:23+09:00"
+   "at_kst": "2026-12-18T22:42:40+09:00"
   },
   {
    "source": "daum_daily_samsung",
    "ok": true,
-   "rows": 619,
+   "rows": 620,
    "error": "",
-   "at_kst": "2026-12-17T23:03:24+09:00"
+   "at_kst": "2026-12-18T22:42:41+09:00"
   },
   {
    "source": "daum_daily_skhynix",
    "ok": true,
-   "rows": 619,
+   "rows": 620,
    "error": "",
-   "at_kst": "2026-12-17T23:03:25+09:00"
+   "at_kst": "2026-12-18T22:42:42+09:00"
   },
   {
    "source": "daum_daily_kospi",
    "ok": true,
-   "rows": 619,
+   "rows": 620,
    "error": "",
-   "at_kst": "2026-12-17T23:03:25+09:00"
+   "at_kst": "2026-12-18T22:42:43+09:00"
   },
   {
    "source": "daum_daily_kosdaq",
    "ok": true,
-   "rows": 619,
+   "rows": 620,
    "error": "",
-   "at_kst": "2026-12-17T23:03:26+09:00"
+   "at_kst": "2026-12-18T22:42:44+09:00"
   },
   {
    "source": "naver_daily_samsung",
    "ok": true,
-   "rows": 550,
+   "rows": 551,
    "error": "",
-   "at_kst": "2026-12-17T23:03:27+09:00"
+   "at_kst": "2026-12-18T22:42:45+09:00"
   },
   {
    "source": "naver_daily_kospi",
    "ok": true,
-   "rows": 550,
+   "rows": 551,
    "error": "",
-   "at_kst": "2026-12-17T23:03:28+09:00"
+   "at_kst": "2026-12-18T22:42:46+09:00"
   },
   {
    "source": "yahoo_daily_kr",
    "ok": true,
-   "rows": 2455,
+   "rows": 2458,
    "error": "",
-   "at_kst": "2026-12-17T23:03:28+09:00"
+   "at_kst": "2026-12-18T22:42:47+09:00"
   },
   {
    "source": "daum_investor_samsung",
    "ok": true,
-   "rows": 620,
+   "rows": 621,
    "error": "",
-   "at_kst": "2026-12-17T23:03:30+09:00"
+   "at_kst": "2026-12-18T22:42:48+09:00"
   },
   {
    "source": "naver_trend_samsung",
    "ok": true,
-   "rows": 80,
+   "rows": 81,
    "error": "",
-   "at_kst": "2026-12-17T23:03:31+09:00"
+   "at_kst": "2026-12-18T22:42:49+09:00"
   },
   {
    "source": "krx_flows_samsung",
    "ok": false,
    "rows": 0,
    "error": "ValueError: empty response",
-   "at_kst": "2026-12-17T23:03:32+09:00"
+   "at_kst": "2026-12-18T22:42:50+09:00"
   }
  ]
 }
