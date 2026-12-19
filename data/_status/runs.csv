@@ -588,3 +588,5 @@ yahoo_daily_kr,True,2458,,2026-12-19T00:55:27+09:00,flows,2026-12-19T00:55:36+09
 daum_investor_samsung,True,621,,2026-12-19T00:55:28+09:00,flows,2026-12-19T00:55:36+09:00
 naver_trend_samsung,True,81,,2026-12-19T00:55:29+09:00,flows,2026-12-19T00:55:36+09:00
 krx_flows_samsung,False,0,ValueError: empty response,2026-12-19T00:55:30+09:00,flows,2026-12-19T00:55:36+09:00
+daum_daily_sox,True,820,,2026-12-19T10:08:30+09:00,us,2026-12-19T10:08:34+09:00
+yahoo_daily_us,True,5441,,2026-12-19T10:08:32+09:00,us,2026-12-19T10:08:34+09:00
