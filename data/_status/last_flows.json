@@ -1,76 +1,76 @@
 {
  "mode": "flows",
- "finished_at_kst": "2026-12-19T00:55:36+09:00",
+ "finished_at_kst": "2026-12-22T04:24:48+09:00",
  "results": [
   {
    "source": "daum_daily_samsung",
-   "ok": true,
-   "rows": 620,
-   "error": "",
-   "at_kst": "2026-12-19T00:55:22+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/charts/A005930/days?limit=10&adjusted=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7f38c77567d0>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-22T04:22:53+09:00"
   },
   {
    "source": "daum_daily_skhynix",
-   "ok": true,
-   "rows": 620,
-   "error": "",
-   "at_kst": "2026-12-19T00:55:23+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/charts/A000660/days?limit=10&adjusted=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7f38c7791610>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-22T04:23:14+09:00"
   },
   {
    "source": "daum_daily_kospi",
-   "ok": true,
-   "rows": 620,
-   "error": "",
-   "at_kst": "2026-12-19T00:55:24+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/charts/KGG01P/days?limit=10&adjusted=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7f38c7793450>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-22T04:23:34+09:00"
   },
   {
    "source": "daum_daily_kosdaq",
-   "ok": true,
-   "rows": 620,
-   "error": "",
-   "at_kst": "2026-12-19T00:55:25+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/charts/QGG01P/days?limit=10&adjusted=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7f38c77c12d0>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-22T04:23:55+09:00"
   },
   {
    "source": "naver_daily_samsung",
    "ok": true,
-   "rows": 551,
+   "rows": 552,
    "error": "",
-   "at_kst": "2026-12-19T00:55:25+09:00"
+   "at_kst": "2026-12-22T04:24:15+09:00"
   },
   {
    "source": "naver_daily_kospi",
    "ok": true,
-   "rows": 551,
+   "rows": 552,
    "error": "",
-   "at_kst": "2026-12-19T00:55:26+09:00"
+   "at_kst": "2026-12-22T04:24:16+09:00"
   },
   {
    "source": "yahoo_daily_kr",
    "ok": true,
-   "rows": 2458,
+   "rows": 2461,
    "error": "",
-   "at_kst": "2026-12-19T00:55:27+09:00"
+   "at_kst": "2026-12-22T04:24:16+09:00"
   },
   {
    "source": "daum_investor_samsung",
-   "ok": true,
-   "rows": 621,
-   "error": "",
-   "at_kst": "2026-12-19T00:55:28+09:00"
+   "ok": false,
+   "rows": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/investor/days?symbolCode=A005930&page=1&perPage=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7f38c6099250>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",
+   "at_kst": "2026-12-22T04:24:17+09:00"
   },
   {
    "source": "naver_trend_samsung",
    "ok": true,
-   "rows": 81,
+   "rows": 82,
    "error": "",
-   "at_kst": "2026-12-19T00:55:29+09:00"
+   "at_kst": "2026-12-22T04:24:38+09:00"
   },
   {
    "source": "krx_flows_samsung",
    "ok": false,
    "rows": 0,
    "error": "ValueError: empty response",
-   "at_kst": "2026-12-19T00:55:30+09:00"
+   "at_kst": "2026-12-22T04:24:38+09:00"
   }
  ]
 }
