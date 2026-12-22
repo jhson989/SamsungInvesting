@@ -627,3 +627,18 @@ daum_quote_skhynix,True,2,,2026-12-22T15:32:24+09:00,intraday,2026-12-22T15:32:2
 daum_quote_kospi,True,2,,2026-12-22T15:32:25+09:00,intraday,2026-12-22T15:32:27+09:00
 daum_quote_kosdaq,True,2,,2026-12-22T15:32:25+09:00,intraday,2026-12-22T15:32:27+09:00
 naver_realtime_samsung,True,2,,2026-12-22T15:32:26+09:00,intraday,2026-12-22T15:32:27+09:00
+daum_quote_samsung,True,3,,2026-12-22T23:51:35+09:00,close,2026-12-22T23:51:58+09:00
+daum_quote_skhynix,True,3,,2026-12-22T23:51:37+09:00,close,2026-12-22T23:51:58+09:00
+daum_quote_kospi,True,3,,2026-12-22T23:51:38+09:00,close,2026-12-22T23:51:58+09:00
+daum_quote_kosdaq,True,3,,2026-12-22T23:51:39+09:00,close,2026-12-22T23:51:58+09:00
+naver_realtime_samsung,True,3,,2026-12-22T23:51:40+09:00,close,2026-12-22T23:51:58+09:00
+daum_daily_samsung,True,622,,2026-12-22T23:51:41+09:00,close,2026-12-22T23:51:58+09:00
+daum_daily_skhynix,True,622,,2026-12-22T23:51:42+09:00,close,2026-12-22T23:51:58+09:00
+daum_daily_kospi,True,622,,2026-12-22T23:51:43+09:00,close,2026-12-22T23:51:58+09:00
+daum_daily_kosdaq,True,622,,2026-12-22T23:51:44+09:00,close,2026-12-22T23:51:58+09:00
+naver_daily_samsung,True,553,,2026-12-22T23:51:45+09:00,close,2026-12-22T23:51:58+09:00
+naver_daily_kospi,True,553,,2026-12-22T23:51:46+09:00,close,2026-12-22T23:51:58+09:00
+yahoo_daily_kr,True,2464,,2026-12-22T23:51:46+09:00,close,2026-12-22T23:51:58+09:00
+daum_investor_samsung,True,623,,2026-12-22T23:51:47+09:00,close,2026-12-22T23:51:58+09:00
+naver_trend_samsung,True,83,,2026-12-22T23:51:49+09:00,close,2026-12-22T23:51:58+09:00
+krx_flows_samsung,False,0,ValueError: empty response,2026-12-22T23:51:50+09:00,close,2026-12-22T23:51:58+09:00
