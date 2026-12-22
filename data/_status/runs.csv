@@ -620,3 +620,5 @@ yahoo_daily_kr,True,2461,,2026-12-22T04:24:16+09:00,flows,2026-12-22T04:24:48+09
 daum_investor_samsung,False,0,"ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/investor/days?symbolCode=A005930&page=1&perPage=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7f38c6099250>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",2026-12-22T04:24:17+09:00,flows,2026-12-22T04:24:48+09:00
 naver_trend_samsung,True,82,,2026-12-22T04:24:38+09:00,flows,2026-12-22T04:24:48+09:00
 krx_flows_samsung,False,0,ValueError: empty response,2026-12-22T04:24:38+09:00,flows,2026-12-22T04:24:48+09:00
+daum_daily_sox,True,821,,2026-12-22T12:14:01+09:00,us,2026-12-22T12:14:04+09:00
+yahoo_daily_us,True,5449,,2026-12-22T12:14:02+09:00,us,2026-12-22T12:14:04+09:00
