@@ -622,3 +622,8 @@ naver_trend_samsung,True,82,,2026-12-22T04:24:38+09:00,flows,2026-12-22T04:24:48
 krx_flows_samsung,False,0,ValueError: empty response,2026-12-22T04:24:38+09:00,flows,2026-12-22T04:24:48+09:00
 daum_daily_sox,True,821,,2026-12-22T12:14:01+09:00,us,2026-12-22T12:14:04+09:00
 yahoo_daily_us,True,5449,,2026-12-22T12:14:02+09:00,us,2026-12-22T12:14:04+09:00
+daum_quote_samsung,True,2,,2026-12-22T15:32:23+09:00,intraday,2026-12-22T15:32:27+09:00
+daum_quote_skhynix,True,2,,2026-12-22T15:32:24+09:00,intraday,2026-12-22T15:32:27+09:00
+daum_quote_kospi,True,2,,2026-12-22T15:32:25+09:00,intraday,2026-12-22T15:32:27+09:00
+daum_quote_kosdaq,True,2,,2026-12-22T15:32:25+09:00,intraday,2026-12-22T15:32:27+09:00
+naver_realtime_samsung,True,2,,2026-12-22T15:32:26+09:00,intraday,2026-12-22T15:32:27+09:00
