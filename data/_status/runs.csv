@@ -674,3 +674,13 @@ yahoo_daily_kr,True,2467,,2026-12-23T23:45:54+09:00,close,2026-12-23T23:46:24+09
 daum_investor_samsung,False,0,"ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/investor/days?symbolCode=A005930&page=1&perPage=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7fa1d80cf090>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",2026-12-23T23:45:56+09:00,close,2026-12-23T23:46:24+09:00
 naver_trend_samsung,True,84,,2026-12-23T23:46:16+09:00,close,2026-12-23T23:46:24+09:00
 krx_flows_samsung,False,0,ValueError: empty response,2026-12-23T23:46:17+09:00,close,2026-12-23T23:46:24+09:00
+daum_daily_samsung,True,623,,2026-12-24T01:50:02+09:00,flows,2026-12-24T01:50:19+09:00
+daum_daily_skhynix,True,623,,2026-12-24T01:50:03+09:00,flows,2026-12-24T01:50:19+09:00
+daum_daily_kospi,True,623,,2026-12-24T01:50:04+09:00,flows,2026-12-24T01:50:19+09:00
+daum_daily_kosdaq,True,623,,2026-12-24T01:50:05+09:00,flows,2026-12-24T01:50:19+09:00
+naver_daily_samsung,True,554,,2026-12-24T01:50:06+09:00,flows,2026-12-24T01:50:19+09:00
+naver_daily_kospi,True,554,,2026-12-24T01:50:07+09:00,flows,2026-12-24T01:50:19+09:00
+yahoo_daily_kr,True,2467,,2026-12-24T01:50:08+09:00,flows,2026-12-24T01:50:19+09:00
+daum_investor_samsung,True,624,,2026-12-24T01:50:09+09:00,flows,2026-12-24T01:50:19+09:00
+naver_trend_samsung,True,84,,2026-12-24T01:50:10+09:00,flows,2026-12-24T01:50:19+09:00
+krx_flows_samsung,False,0,ValueError: empty response,2026-12-24T01:50:11+09:00,flows,2026-12-24T01:50:19+09:00
