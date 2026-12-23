@@ -131,7 +131,7 @@
    }
   },
   "naver": {
-   "fetched_at_kst": "2026-12-23T14:49:02+09:00",
+   "fetched_at_kst": "2026-12-23T23:44:31+09:00",
    "raw": {
     "itemCode": "005930",
     "stockName": "삼성전자",
@@ -145,19 +145,19 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "nationCode": "KOR",
+     "name": "KOSPI",
      "nationName": "대한민국",
      "stockType": "domestic",
-     "name": "KOSPI"
+     "nationCode": "KOR"
     },
-    "closePrice": "180,600",
-    "compareToPreviousClosePrice": "1,700",
+    "closePrice": "182,300",
+    "compareToPreviousClosePrice": "3,400",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "0.95",
+    "fluctuationsRatio": "1.90",
     "tradeStopType": {
      "code": "1",
      "text": "운영.Trading",
@@ -169,15 +169,15 @@
     "openPrice": "180,600",
     "highPrice": "185,700",
     "lowPrice": "179,100",
-    "accumulatedTradingVolume": "12,523,911",
-    "accumulatedTradingValue": "2조 2,787억",
-    "marketStatus": "OPEN",
-    "marketStatusDetailType": "open",
-    "localTradedAt": "2026-12-23T14:49:02.257148+09:00",
+    "accumulatedTradingVolume": "15,976,180",
+    "accumulatedTradingValue": "2조 9,034억",
+    "marketStatus": "CLOSE",
+    "marketStatusDetailType": "close",
+    "localTradedAt": "2026-12-23T20:00:00+09:00",
     "overMarketPriceInfo": {
-     "tradingSessionType": "REGULAR_MARKET",
-     "overMarketStatus": "OPEN",
-     "overPrice": "180,600",
+     "tradingSessionType": "AFTER_MARKET",
+     "overMarketStatus": "CLOSE",
+     "overPrice": "182,400",
      "openPrice": "179,000",
      "highPrice": "185,700",
      "lowPrice": "178,400",
@@ -186,9 +186,9 @@
       "text": "상승",
       "name": "RISING"
      },
-     "compareToPreviousClosePrice": "1,700",
-     "fluctuationsRatio": "0.95",
-     "localTradedAt": "2026-12-23T14:49:02.257164+09:00",
+     "compareToPreviousClosePrice": "3,500",
+     "fluctuationsRatio": "1.96",
+     "localTradedAt": "2026-12-23T20:00:00.000000+09:00",
      "tradeStopType": {
       "code": "1",
       "text": "운영.Trading",
@@ -197,40 +197,40 @@
      "tradableStatus": "tradable",
      "tradableStatusCode": "ok",
      "tradableStatusUpdatedAt": "2026-12-23T07:10:13.241+09:00",
-     "accumulatedTradingVolume": "8,543,116",
-     "accumulatedTradingValue": "1조 5,518억",
-     "accumulatedTradingVolumeRaw": "8543116",
-     "accumulatedTradingValueRaw": "1551773000000"
+     "accumulatedTradingVolume": "10,366,158",
+     "accumulatedTradingValue": "1조 8,826억",
+     "accumulatedTradingVolumeRaw": "10366158",
+     "accumulatedTradingValueRaw": "1882575000000"
     },
     "integratedPriceInfo": {
      "openPrice": "179,000",
      "highPrice": "185,700",
      "lowPrice": "178,400",
-     "accumulatedTradingVolume": "21,067,027",
-     "accumulatedTradingValue": "3조 8,305억",
-     "accumulatedTradingVolumeRaw": "21067027",
-     "accumulatedTradingValueRaw": "3830499000000"
+     "accumulatedTradingVolume": "26,342,338",
+     "accumulatedTradingValue": "4조 7,860억",
+     "accumulatedTradingVolumeRaw": "26342338",
+     "accumulatedTradingValueRaw": "4786014000000"
     },
     "isinCode": "KR7005930003",
     "myDataCode": null,
     "stockEndUrl": null,
-    "symbolCode": "005930",
     "currencyType": {
      "code": "KRW",
      "text": "Republic of Korea won",
      "name": "KRW"
     },
-    "marketSessionType": "regularMarket",
-    "closePriceRaw": "180600",
-    "compareToPreviousClosePriceRaw": "1700",
-    "fluctuationsRatioRaw": "0.95",
+    "symbolCode": "005930",
+    "marketSessionType": "afterMarket",
+    "closePriceRaw": "182300",
+    "compareToPreviousClosePriceRaw": "3400",
+    "fluctuationsRatioRaw": "1.90",
     "openPriceRaw": "180600",
     "highPriceRaw": "185700",
     "lowPriceRaw": "179100",
-    "accumulatedTradingVolumeRaw": "12523911",
-    "accumulatedTradingValueRaw": "2278726000000",
-    "marketValueFull": "1,055,837,916,604,800",
-    "marketValueFullRaw": "1055837916604800"
+    "accumulatedTradingVolumeRaw": "15976180",
+    "accumulatedTradingValueRaw": "2903439000000",
+    "marketValueFull": "1,065,776,590,238,400",
+    "marketValueFullRaw": "1065776590238400"
    }
   }
  },
