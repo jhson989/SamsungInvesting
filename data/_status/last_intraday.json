@@ -1,5 +1,41 @@
 {
  "mode": "intraday",
- "finished_at_kst": "2026-12-23T21:44:16+09:00",
- "results": []
+ "finished_at_kst": "2026-12-24T14:53:03+09:00",
+ "results": [
+  {
+   "source": "daum_quote_samsung",
+   "ok": true,
+   "rows": 1,
+   "error": "",
+   "at_kst": "2026-12-24T14:52:58+09:00"
+  },
+  {
+   "source": "daum_quote_skhynix",
+   "ok": true,
+   "rows": 1,
+   "error": "",
+   "at_kst": "2026-12-24T14:52:59+09:00"
+  },
+  {
+   "source": "daum_quote_kospi",
+   "ok": true,
+   "rows": 1,
+   "error": "",
+   "at_kst": "2026-12-24T14:53:00+09:00"
+  },
+  {
+   "source": "daum_quote_kosdaq",
+   "ok": true,
+   "rows": 1,
+   "error": "",
+   "at_kst": "2026-12-24T14:53:01+09:00"
+  },
+  {
+   "source": "naver_realtime_samsung",
+   "ok": true,
+   "rows": 1,
+   "error": "",
+   "at_kst": "2026-12-24T14:53:02+09:00"
+  }
+ ]
 }
