@@ -1,76 +1,76 @@
 {
  "mode": "flows",
- "finished_at_kst": "2026-12-24T01:50:19+09:00",
+ "finished_at_kst": "2026-12-25T01:46:37+09:00",
  "results": [
   {
    "source": "daum_daily_samsung",
    "ok": true,
-   "rows": 623,
+   "rows": 624,
    "error": "",
-   "at_kst": "2026-12-24T01:50:02+09:00"
+   "at_kst": "2026-12-25T01:46:23+09:00"
   },
   {
    "source": "daum_daily_skhynix",
    "ok": true,
-   "rows": 623,
+   "rows": 624,
    "error": "",
-   "at_kst": "2026-12-24T01:50:03+09:00"
+   "at_kst": "2026-12-25T01:46:24+09:00"
   },
   {
    "source": "daum_daily_kospi",
    "ok": true,
-   "rows": 623,
+   "rows": 624,
    "error": "",
-   "at_kst": "2026-12-24T01:50:04+09:00"
+   "at_kst": "2026-12-25T01:46:24+09:00"
   },
   {
    "source": "daum_daily_kosdaq",
    "ok": true,
-   "rows": 623,
+   "rows": 624,
    "error": "",
-   "at_kst": "2026-12-24T01:50:05+09:00"
+   "at_kst": "2026-12-25T01:46:25+09:00"
   },
   {
    "source": "naver_daily_samsung",
    "ok": true,
-   "rows": 554,
+   "rows": 555,
    "error": "",
-   "at_kst": "2026-12-24T01:50:06+09:00"
+   "at_kst": "2026-12-25T01:46:26+09:00"
   },
   {
    "source": "naver_daily_kospi",
    "ok": true,
-   "rows": 554,
+   "rows": 555,
    "error": "",
-   "at_kst": "2026-12-24T01:50:07+09:00"
+   "at_kst": "2026-12-25T01:46:27+09:00"
   },
   {
    "source": "yahoo_daily_kr",
    "ok": true,
-   "rows": 2467,
+   "rows": 2470,
    "error": "",
-   "at_kst": "2026-12-24T01:50:08+09:00"
+   "at_kst": "2026-12-25T01:46:28+09:00"
   },
   {
    "source": "daum_investor_samsung",
    "ok": true,
-   "rows": 624,
+   "rows": 625,
    "error": "",
-   "at_kst": "2026-12-24T01:50:09+09:00"
+   "at_kst": "2026-12-25T01:46:29+09:00"
   },
   {
    "source": "naver_trend_samsung",
    "ok": true,
-   "rows": 84,
+   "rows": 85,
    "error": "",
-   "at_kst": "2026-12-24T01:50:10+09:00"
+   "at_kst": "2026-12-25T01:46:30+09:00"
   },
   {
    "source": "krx_flows_samsung",
-   "ok": false,
-   "rows": 0,
-   "error": "ValueError: empty response",
-   "at_kst": "2026-12-24T01:50:11+09:00"
+   "ok": true,
+   "rows": 9,
+   "error": "",
+   "at_kst": "2026-12-25T01:46:31+09:00"
   }
  ]
 }
