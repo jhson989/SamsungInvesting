@@ -1,7 +1,7 @@
 {
  "samsung": {
   "daum": {
-   "fetched_at_kst": "2026-12-24T23:43:37+09:00",
+   "fetched_at_kst": "2026-12-25T14:43:40+09:00",
    "raw": {
     "symbolCode": "A005930",
     "code": "KR7005930003",
@@ -45,7 +45,7 @@
     "sectorCode": null,
     "sectorName": null,
     "sectorChangeRate": 0.0,
-    "sectorPer": 21.48563,
+    "sectorPer": 21.69352,
     "wicsSectorCode": "G453010",
     "wicsSectorName": "반도체와반도체장비",
     "wicsSectorChangeRate": 0.0089354178,
@@ -131,7 +131,7 @@
    }
   },
   "naver": {
-   "fetched_at_kst": "2026-12-24T23:43:42+09:00",
+   "fetched_at_kst": "2026-12-25T14:43:43+09:00",
    "raw": {
     "itemCode": "005930",
     "stockName": "삼성전자",
@@ -214,12 +214,15 @@
     "isinCode": "KR7005930003",
     "myDataCode": null,
     "stockEndUrl": null,
-    "symbolCode": "005930",
     "currencyType": {
      "code": "KRW",
      "text": "Republic of Korea won",
      "name": "KRW"
     },
+    "symbolCode": "005930",
+    "marketSessionType": "afterMarket",
+    "closePriceRaw": "183900",
+    "compareToPreviousClosePriceRaw": "3100",
     "fluctuationsRatioRaw": "1.71",
     "openPriceRaw": "184100",
     "highPriceRaw": "185000",
@@ -227,16 +230,13 @@
     "accumulatedTradingVolumeRaw": "11735250",
     "accumulatedTradingValueRaw": "2153681000000",
     "marketValueFull": "1,075,130,636,011,200",
-    "marketValueFullRaw": "1075130636011200",
-    "marketSessionType": "afterMarket",
-    "closePriceRaw": "183900",
-    "compareToPreviousClosePriceRaw": "3100"
+    "marketValueFullRaw": "1075130636011200"
    }
   }
  },
  "skhynix": {
   "daum": {
-   "fetched_at_kst": "2026-12-24T23:43:39+09:00",
+   "fetched_at_kst": "2026-12-25T14:43:41+09:00",
    "raw": {
     "symbolCode": "A000660",
     "code": "KR7000660001",
@@ -280,7 +280,7 @@
     "sectorCode": null,
     "sectorName": null,
     "sectorChangeRate": 0.0,
-    "sectorPer": 21.48563,
+    "sectorPer": 21.69352,
     "wicsSectorCode": "G453010",
     "wicsSectorName": "반도체와반도체장비",
     "wicsSectorChangeRate": 0.0089354178,
@@ -368,7 +368,7 @@
  },
  "kospi": {
   "daum": {
-   "fetched_at_kst": "2026-12-24T23:43:40+09:00",
+   "fetched_at_kst": "2026-12-25T14:43:42+09:00",
    "raw": {
     "symbolCode": "KGG01P",
     "code": "KRD020020008",
@@ -499,7 +499,7 @@
  },
  "kosdaq": {
   "daum": {
-   "fetched_at_kst": "2026-12-24T23:43:41+09:00",
+   "fetched_at_kst": "2026-12-25T14:43:42+09:00",
    "raw": {
     "symbolCode": "QGG01P",
     "code": "KRD020040006",
