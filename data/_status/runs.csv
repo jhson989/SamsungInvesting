@@ -809,3 +809,8 @@ naver_trend_samsung,True,87,,2026-12-30T02:29:56+09:00,flows,2026-12-30T02:30:03
 krx_flows_samsung,True,11,,2026-12-30T02:29:57+09:00,flows,2026-12-30T02:30:03+09:00
 daum_daily_sox,False,0,"ConnectTimeout: HTTPSConnectionPool(host='finance.daum.net', port=443): Max retries exceeded with url: /api/quote/US.SOX/days?page=1&perPage=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance.daum.net', port=443) at 0x7fa41ee55f10>, 'Connection to finance.daum.net timed out. (connect timeout=20)'))",2026-12-30T11:34:42+09:00,us,2026-12-30T11:35:05+09:00
 yahoo_daily_us,True,5485,,2026-12-30T11:35:03+09:00,us,2026-12-30T11:35:05+09:00
+daum_quote_samsung,True,2,,2026-12-30T14:59:13+09:00,intraday,2026-12-30T14:59:18+09:00
+daum_quote_skhynix,True,2,,2026-12-30T14:59:14+09:00,intraday,2026-12-30T14:59:18+09:00
+daum_quote_kospi,True,2,,2026-12-30T14:59:15+09:00,intraday,2026-12-30T14:59:18+09:00
+daum_quote_kosdaq,True,2,,2026-12-30T14:59:16+09:00,intraday,2026-12-30T14:59:18+09:00
+naver_realtime_samsung,True,2,,2026-12-30T14:59:17+09:00,intraday,2026-12-30T14:59:18+09:00
