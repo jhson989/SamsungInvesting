@@ -1,7 +1,7 @@
 {
  "samsung": {
   "daum": {
-   "fetched_at_kst": "2027-01-01T15:32:51+09:00",
+   "fetched_at_kst": "2027-01-02T00:40:32+09:00",
    "raw": {
     "symbolCode": "A005930",
     "code": "KR7005930003",
@@ -131,7 +131,7 @@
    }
   },
   "naver": {
-   "fetched_at_kst": "2027-01-01T15:32:54+09:00",
+   "fetched_at_kst": "2027-01-02T00:40:35+09:00",
    "raw": {
     "itemCode": "005930",
     "stockName": "삼성전자",
@@ -199,8 +199,8 @@
      "tradableStatusUpdatedAt": "2026-12-30T07:10:13.343+09:00",
      "accumulatedTradingVolume": "6,050,712",
      "accumulatedTradingValue": "1조 670억",
-     "accumulatedTradingVolumeRaw": "6050712",
-     "accumulatedTradingValueRaw": "1066963000000"
+     "accumulatedTradingValueRaw": "1066963000000",
+     "accumulatedTradingVolumeRaw": "6050712"
     },
     "integratedPriceInfo": {
      "openPrice": "177,400",
@@ -208,35 +208,35 @@
      "lowPrice": "175,100",
      "accumulatedTradingVolume": "17,020,151",
      "accumulatedTradingValue": "2조 9,978억",
-     "accumulatedTradingVolumeRaw": "17020151",
-     "accumulatedTradingValueRaw": "2997820000000"
+     "accumulatedTradingValueRaw": "2997820000000",
+     "accumulatedTradingVolumeRaw": "17020151"
     },
     "isinCode": "KR7005930003",
     "myDataCode": null,
     "stockEndUrl": null,
-    "symbolCode": "005930",
     "currencyType": {
      "code": "KRW",
      "text": "Republic of Korea won",
      "name": "KRW"
     },
-    "compareToPreviousClosePriceRaw": "-4600",
+    "symbolCode": "005930",
     "marketSessionType": "afterMarket",
+    "accumulatedTradingValueRaw": "1930857000000",
     "marketValueFull": "1,031,868,174,312,000",
     "marketValueFullRaw": "1031868174312000",
-    "accumulatedTradingVolumeRaw": "10969439",
-    "accumulatedTradingValueRaw": "1930857000000",
-    "lowPriceRaw": "175100",
-    "highPriceRaw": "177600",
+    "closePriceRaw": "176500",
+    "compareToPreviousClosePriceRaw": "-4600",
     "fluctuationsRatioRaw": "-2.54",
     "openPriceRaw": "177300",
-    "closePriceRaw": "176500"
+    "highPriceRaw": "177600",
+    "lowPriceRaw": "175100",
+    "accumulatedTradingVolumeRaw": "10969439"
    }
   }
  },
  "skhynix": {
   "daum": {
-   "fetched_at_kst": "2027-01-01T15:32:52+09:00",
+   "fetched_at_kst": "2027-01-02T00:40:33+09:00",
    "raw": {
     "symbolCode": "A000660",
     "code": "KR7000660001",
@@ -368,7 +368,7 @@
  },
  "kospi": {
   "daum": {
-   "fetched_at_kst": "2027-01-01T15:32:53+09:00",
+   "fetched_at_kst": "2027-01-02T00:40:33+09:00",
    "raw": {
     "symbolCode": "KGG01P",
     "code": "KRD020020008",
@@ -499,7 +499,7 @@
  },
  "kosdaq": {
   "daum": {
-   "fetched_at_kst": "2027-01-01T15:32:53+09:00",
+   "fetched_at_kst": "2027-01-02T00:40:34+09:00",
    "raw": {
     "symbolCode": "QGG01P",
     "code": "KRD020040006",
